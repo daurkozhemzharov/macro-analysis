@@ -1,0 +1,26 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              Inflation   R-squared:                       0.650
+Model:                            OLS   Adj. R-squared:                  0.634
+Method:                 Least Squares   F-statistic:                     41.75
+Date:                Tue, 14 Apr 2026   Prob (F-statistic):           5.58e-11
+Time:                        21:54:12   Log-Likelihood:                -84.161
+No. Observations:                  48   AIC:                             174.3
+Df Residuals:                      45   BIC:                             179.9
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const           10.5190      1.015     10.368      0.000       8.476      12.563
+InterestRate    -0.2080      0.136     -1.526      0.134      -0.482       0.067
+Unemployment    -0.9199      0.115     -7.979      0.000      -1.152      -0.688
+==============================================================================
+Omnibus:                        5.044   Durbin-Watson:                   0.332
+Prob(Omnibus):                  0.080   Jarque-Bera (JB):                2.098
+Skew:                           0.122   Prob(JB):                        0.350
+Kurtosis:                       2.005   Cond. No.                         37.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

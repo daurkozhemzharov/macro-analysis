@@ -1,0 +1,63 @@
+CANADIAN MACRO ANALYSIS SUMMARY
+========================================
+
+Observation count: 48
+Date range: 2020-01-01 to 2023-12-01
+
+1. CORRELATION RESULTS
+-------------------------
+              Inflation  Unemployment  InterestRate
+Inflation      1.000000     -0.794799      0.392984
+Unemployment  -0.794799      1.000000     -0.626464
+InterestRate   0.392984     -0.626464      1.000000
+
+Interpretation:
+- Inflation vs Unemployment correlation: -0.7948
+- Inflation vs Interest Rate correlation: 0.3930
+
+2. LAG ANALYSIS
+-------------------------
+ LagMonths  Correlation_Inflation_vs_LaggedInterest
+         3                                 0.149044
+         6                                -0.083517
+         9                                -0.313255
+        12                                -0.514470
+
+Strongest lag relationship appears at 12 months with correlation -0.5145
+
+3. REGRESSION RESULTS
+-------------------------
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:              Inflation   R-squared:                       0.650
+Model:                            OLS   Adj. R-squared:                  0.634
+Method:                 Least Squares   F-statistic:                     41.75
+Date:                Tue, 14 Apr 2026   Prob (F-statistic):           5.58e-11
+Time:                        21:54:12   Log-Likelihood:                -84.161
+No. Observations:                  48   AIC:                             174.3
+Df Residuals:                      45   BIC:                             179.9
+Df Model:                           2                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+const           10.5190      1.015     10.368      0.000       8.476      12.563
+InterestRate    -0.2080      0.136     -1.526      0.134      -0.482       0.067
+Unemployment    -0.9199      0.115     -7.979      0.000      -1.152      -0.688
+==============================================================================
+Omnibus:                        5.044   Durbin-Watson:                   0.332
+Prob(Omnibus):                  0.080   Jarque-Bera (JB):                2.098
+Skew:                           0.122   Prob(JB):                        0.350
+Kurtosis:                       2.005   Cond. No.                         37.3
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+4. SIMPLE TAKEAWAYS
+-------------------------
+Use the correlations, lag analysis, and regression coefficients together.
+Do not rely on one number alone. For your report, discuss whether:
+- the Phillips Curve appears weak or strong,
+- interest rates seem to affect inflation with delay,
+- recent years look different from earlier periods.

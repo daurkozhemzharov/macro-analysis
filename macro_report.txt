@@ -1,0 +1,63 @@
+CANADIAN MACROECONOMIC ANALYSIS REPORT
+
+1.  INTRODUCTION This project analyzes the relationship between
+    inflation, unemployment, and interest rates in Canada using monthly
+    macroeconomic data from 2020 to 2023. The goal is to evaluate key
+    economic theories and understand how monetary policy impacts
+    inflation.
+
+2.  DATA The dataset consists of three variables:
+
+-   Inflation (calculated as year-over-year CPI change)
+-   Unemployment rate (monthly, seasonally adjusted)
+-   Interest rate (central bank policy rate)
+
+All data was cleaned, aligned, and converted into a consistent monthly
+format.
+
+3.  METHODOLOGY The analysis includes:
+
+-   Time series visualization
+-   Correlation analysis
+-   Lag analysis (3, 6, 9, 12 months)
+-   Multiple linear regression
+
+4.  RESULTS
+
+4.1 Phillips Curve A strong negative correlation (-0.79) was found
+between inflation and unemployment. This supports the Phillips Curve
+theory, suggesting that lower unemployment is associated with higher
+inflation.
+
+4.2 Interest Rate Relationship A moderate positive correlation (0.39)
+was observed between interest rates and inflation. This likely reflects
+the central bank’s response to inflation rather than a direct causal
+effect.
+
+4.3 Lag Analysis The strongest relationship between interest rates and
+inflation occurs at a 12-month lag (-0.51). This indicates that monetary
+policy impacts inflation with a delay.
+
+4.4 Regression Analysis The regression model explains approximately 65%
+of the variation in inflation (R² = 0.65). - Unemployment has a strong
+negative and statistically significant effect on inflation. - Interest
+rates are not statistically significant in the short term.
+
+5.  DISCUSSION The results confirm that labor market conditions play a
+    major role in inflation dynamics. While interest rates are an
+    important policy tool, their effects are not immediate and operate
+    with a time lag.
+
+6.  LIMITATIONS
+
+-   The dataset covers a relatively short time period (2020–2023)
+-   External shocks, such as COVID-19, may influence results
+-   Correlation does not imply causation
+
+7.  CONCLUSION This analysis demonstrates that macroeconomic theory can
+    be applied to real-world data. The findings highlight the importance
+    of unemployment in explaining inflation and show that monetary
+    policy effects are delayed.
+
+Overall, this project combines economic theory with data analysis and
+provides practical insights into Canada’s macroeconomic environment.
